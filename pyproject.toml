@@ -1,0 +1,18 @@
+[project]
+name = "dspy-csv"
+version = "0.1.0"
+description = "DSPy Prompt Optimizer for Computer System Validation (CSV) in Life Sciences"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "dspy-ai>=3.2.0",
+    "langfuse>=4.10.0",
+    "pydantic>=2.0.0",
+    "python-dotenv>=1.0.0",
+    "litellm>=1.90.0",
+    "pytest>=8.0.0"
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

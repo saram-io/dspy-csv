@@ -1,0 +1,52 @@
+{
+  "predictor.predict": {
+    "traces": [],
+    "train": [],
+    "demos": [],
+    "signature": {
+      "instructions": "Perform Computer System Validation (CSV) requirement traceability mapping between User Requirement Specification (URS) and Functional Requirements (FR).\nEnsure strict coverage evaluation, identify missing regulatory functional requirements, and output gap analysis.",
+      "fields": [
+        {
+          "prefix": "Urs Id:",
+          "description": "Unique identifier of the URS (e.g., URS-LIMS-001)"
+        },
+        {
+          "prefix": "Urs Description:",
+          "description": "Text description of user requirement for GxP system"
+        },
+        {
+          "prefix": "Functional Requirements:",
+          "description": "Formatted list or JSON string of system functional requirements (FR-101, FR-102, etc.)"
+        },
+        {
+          "prefix": "Reasoning:",
+          "description": "${reasoning}"
+        },
+        {
+          "prefix": "Mapped Fr Ids:",
+          "description": "Comma-separated list of matching Functional Requirement IDs (e.g., FR-101, FR-103)"
+        },
+        {
+          "prefix": "Coverage Status:",
+          "description": "Status: FULLY_COVERED, PARTIALLY_COVERED, or UNCOVERED"
+        },
+        {
+          "prefix": "Gap Analysis:",
+          "description": "Detailed technical gap analysis explaining missing functionality or edge cases"
+        },
+        {
+          "prefix": "Compliance Recommendation:",
+          "description": "Recommended action for CSV validation team (e.g., draft additional FR, update URS)"
+        }
+      ]
+    },
+    "lm": null
+  },
+  "metadata": {
+    "dependency_versions": {
+      "python": "3.14",
+      "dspy": "3.2.1",
+      "cloudpickle": "3.1"
+    }
+  }
+}

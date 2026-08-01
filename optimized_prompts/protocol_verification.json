@@ -1,0 +1,60 @@
+{
+  "predictor.predict": {
+    "traces": [],
+    "train": [],
+    "demos": [],
+    "signature": {
+      "instructions": "Verify software test scripts/protocols against GxP requirements and ALCOA+ Data Integrity principles (Attributable, Legible, Contemporaneous, Original, Accurate).\nIdentify test gaps, audit trail coverage, and verification status.",
+      "fields": [
+        {
+          "prefix": "Requirement Id:",
+          "description": "Requirement ID being tested (e.g., FR-LIMS-202)"
+        },
+        {
+          "prefix": "Requirement Text:",
+          "description": "Full text of functional requirement"
+        },
+        {
+          "prefix": "Test Script Id:",
+          "description": "Test script identifier (e.g., OQ-SCRIPT-04)"
+        },
+        {
+          "prefix": "Test Steps:",
+          "description": "Sequential test procedure steps executed during validation"
+        },
+        {
+          "prefix": "Reasoning:",
+          "description": "${reasoning}"
+        },
+        {
+          "prefix": "Verification Status:",
+          "description": "Status: ADEQUATE, INSUFFICIENT, or DEFICIENT"
+        },
+        {
+          "prefix": "Alcoa Data Integrity Check:",
+          "description": "Assessment of ALCOA+ compliance (e.g., Contemporaneous timestamp logging, user ID capture)"
+        },
+        {
+          "prefix": "Audit Trail Tested:",
+          "description": "Audit Trail Verification Covered: YES or NO"
+        },
+        {
+          "prefix": "Test Gaps Identified:",
+          "description": "Specific gaps in step procedure or missing boundary test cases"
+        },
+        {
+          "prefix": "Recommendation:",
+          "description": "Actionable update to test protocol before execution"
+        }
+      ]
+    },
+    "lm": null
+  },
+  "metadata": {
+    "dependency_versions": {
+      "python": "3.14",
+      "dspy": "3.2.1",
+      "cloudpickle": "3.1"
+    }
+  }
+}

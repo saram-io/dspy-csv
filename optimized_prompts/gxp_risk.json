@@ -1,0 +1,60 @@
+{
+  "predictor.predict": {
+    "traces": [],
+    "train": [],
+    "demos": [],
+    "signature": {
+      "instructions": "Perform GxP Risk Assessment for software system components according to GAMP 5 2nd Edition and FDA 21 CFR Part 11 / EU Annex 11.\nAnalyze software module functionality and data types to categorize impact, risk level, and required controls.",
+      "fields": [
+        {
+          "prefix": "Component Id:",
+          "description": "System component ID (e.g., MOD-AUDIT-01)"
+        },
+        {
+          "prefix": "Component Name:",
+          "description": "Name of software component/module"
+        },
+        {
+          "prefix": "Functionality Description:",
+          "description": "Detailed operational description of what the module does"
+        },
+        {
+          "prefix": "Data Processed:",
+          "description": "Type of data handled (e.g., Patient health data, Batch release records, Raw sensor logs)"
+        },
+        {
+          "prefix": "Reasoning:",
+          "description": "${reasoning}"
+        },
+        {
+          "prefix": "Gxp Impact:",
+          "description": "Classification: DIRECT_GXP, INDIRECT_GXP, or NON_GXP"
+        },
+        {
+          "prefix": "Part 11 Applicable:",
+          "description": "Applicability of 21 CFR Part 11 / EU Annex 11: YES or NO"
+        },
+        {
+          "prefix": "Initial Risk Class:",
+          "description": "Risk Class: HIGH, MEDIUM, or LOW based on patient safety, product quality, and data integrity"
+        },
+        {
+          "prefix": "Gamp 5 Category:",
+          "description": "GAMP 5 Category: CAT1_INFRASTRUCTURE, CAT3_NON_CONFIGURED, CAT4_CONFIGURED, or CAT5_CUSTOM"
+        },
+        {
+          "prefix": "Recommended Mitigation Controls:",
+          "description": "Bullet-pointed technical & procedural controls (e.g., Audit trail verification, dual authorization, automated backup verification)"
+        }
+      ]
+    },
+    "lm": null
+  },
+  "metadata": {
+    "dependency_versions": {
+      "python": "3.14",
+      "dspy": "3.2.1",
+      "cloudpickle": "3.1"
+    }
+  }
+}

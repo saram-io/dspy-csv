@@ -1,0 +1,60 @@
+{
+  "predictor.predict": {
+    "traces": [],
+    "train": [],
+    "demos": [],
+    "signature": {
+      "instructions": "Analyze CSV validation test execution deviations/incidents during IQ/OQ/PQ execution.\nDetermine root cause category, evaluate impact on system validation state, and define Corrective Action / Preventive Action (CAPA) steps.",
+      "fields": [
+        {
+          "prefix": "Deviation Id:",
+          "description": "Unique deviation tracking ID (e.g., DEV-2026-042)"
+        },
+        {
+          "prefix": "Test Protocol Step:",
+          "description": "Test protocol step where failure occurred (e.g., Step 4.2 in OQ-VAL-001)"
+        },
+        {
+          "prefix": "Expected Result:",
+          "description": "Expected behavior specified in approved test script"
+        },
+        {
+          "prefix": "Actual Result:",
+          "description": "Actual behavior recorded by test engineer"
+        },
+        {
+          "prefix": "System Log Snippet:",
+          "description": "Relevant error message or system audit log snippet"
+        },
+        {
+          "prefix": "Reasoning:",
+          "description": "${reasoning}"
+        },
+        {
+          "prefix": "Root Cause Category:",
+          "description": "Category: SOFTWARE_DEFECT, TEST_ENVIRONMENT_ISSUE, TESTER_PROCEDURAL_ERROR, or REQUIREMENT_AMBIGUITY"
+        },
+        {
+          "prefix": "Gxp Validation Impact:",
+          "description": "Impact on validated state: CRITICAL_RETEST_REQUIRED, MAJOR_CAPA_NEEDED, or MINOR_NO_IMPACT"
+        },
+        {
+          "prefix": "Technical Justification:",
+          "description": "Scientific/technical reasoning supporting impact assessment"
+        },
+        {
+          "prefix": "Capa Action Plan:",
+          "description": "Clear step-by-step CAPA plan for remediation and re-testing"
+        }
+      ]
+    },
+    "lm": null
+  },
+  "metadata": {
+    "dependency_versions": {
+      "python": "3.14",
+      "dspy": "3.2.1",
+      "cloudpickle": "3.1"
+    }
+  }
+}
